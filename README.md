@@ -14,6 +14,8 @@ Serve un telefono con Android 10 o successivo. Su iPhone non funziona.
 2. Se Android lo chiede, consenti l'installazione da questa origine. È normale per le app che non arrivano dal Play Store.
 3. Tocca **Installa**, poi **Apri**.
 
+Se il telefono dice che il file è danneggiato, il download si è interrotto: scaricalo di nuovo.
+
 L'app non si aggiorna da sola. Per aggiornarla scarica la nuova versione e installala sopra quella che hai: i percorsi già scaricati restano nella cartella Download.
 
 ## Da sapere
